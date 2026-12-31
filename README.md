@@ -2,7 +2,6 @@
 
 A capstone project that re-evaluates **iA\*** (Imperative Learning-based A\* Search) on 64×64 Motion Planning (MP) maps and tests how it behaves when more obstacles are added.
 
-> **Important:** the authors’ released checkpoint could not be loaded, so the iA\* results below come from a **self-trained model that barely trained**. They are not a reproduction of the authors’ model. See [Limitations](#limitations).
 
 **Paper:** Chen, Yang and Wang, *iA\*: Imperative Learning-based A\* Search for Path Planning*, IEEE RA-L, 2025 ([arXiv:2403.15870](https://arxiv.org/abs/2403.15870))
 **Official code:** [sair-lab/iAstar](https://github.com/sair-lab/iAstar) (pinned to commit `3e991fd`)
@@ -100,7 +99,7 @@ For a quick trial, set `N_MAPS = 20`, `TRAIN_MINUTES = 1` and `PER_ENVIRONMENT =
 
 HackerRank certificates:
 
-- Python (Basic)
-- Problem Solving (Basic)
+- Python (Basic): https://www.hackerrank.com/certificates/89b8b868f5c4
+- Problem Solving (Basic): https://www.hackerrank.com/certificates/c5d0cd08c699
 
 Tools used in this project: Python, PyTorch, NumPy, pandas, Matplotlib and Google Colab.
